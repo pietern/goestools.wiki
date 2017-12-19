@@ -1,0 +1,5 @@
+# Raspberry Pi
+
+It would be nice to run a demodulator, packetdump, and even goesdec on a Raspberry Pi. It would be even nicer to have them run in real time. So far, I have verified that packetdump can run in real time on a Raspberry Pi 3. This tool does bit stream synchronization (through correlation with the sync word), Viterbi, and Reed-Solomon correction. It can process a 5 minute GOES-16 bit stream (HRIT has a symbol rate of 927000 symbols per second) in about 4 minute 40 seconds. This doesn't leave a lot of room for error but should be enough. The Pi 3 has a "Quad Core 1.2GHz Broadcom BCM2837 64bit CPU" so that leaves 3 more cores for the other tasks. I think it is not powerful enough to perform signal processing and that this solution would need to use the on-chip [VideoCore processor](https://en.wikipedia.org/wiki/VideoCore). I need to verify this though, because programming this processor means writing assembler from scratch, and using the CPU instead is much much much easier.
+
+This page chronicles the configuration steps necessary to develop on the Raspberry Pi.
