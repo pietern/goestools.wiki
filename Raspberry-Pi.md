@@ -2,6 +2,12 @@ It would be nice to run a demodulator, packetdump, and even goesdec on a Raspber
 
 This page chronicles the configuration steps necessary to develop on the Raspberry Pi.
 
+## Update firmware (optional)
+
+```
+sudo rpi-update
+```
+
 ## Enabling the hardware watchdog
 
 Useful when the board hangs due to a VC programming error.
