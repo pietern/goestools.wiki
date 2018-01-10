@@ -79,6 +79,8 @@ Use `apt-get download` to download deb files of the following packages:
 
 * librtlsdr0
 * librtlsdr-dev
+* libairspy0 (if needed)
+* libairspy-dev (if needed)
 * libudev1
 * libusb-1.0-0
 * libusb-1.0-0-dev
