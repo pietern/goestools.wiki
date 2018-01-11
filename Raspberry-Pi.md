@@ -69,6 +69,17 @@ Dec 19 05:20:42 raspberrypi watchdog[758]: watchdog now set to 10 seconds
 Dec 19 05:20:42 raspberrypi watchdog[758]: hardware watchdog identity: Broadcom BCM2835 Watchdog timer
 ```
 
+## Disable automatic updates
+
+This can put unexpected load on the system when you don't want it...
+
+```
+sudo systemctl stop apt-daily-upgrade.timer
+sudo systemctl stop apt-daily.timer
+sudo systemctl disable apt-daily-upgrade.timer
+sudo systemctl disable apt-daily.timer
+```
+
 ## Cross compilation
 
 (these are partial notes)
