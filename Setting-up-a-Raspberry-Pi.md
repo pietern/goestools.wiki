@@ -94,3 +94,29 @@ Add a file `/etc/modprobe.d/blacklist-rtl2832.conf` with contents:
 blacklist dvb_usb_rtl28xxu
 blacklist rtl2832
 ```
+
+## Install dependencies
+
+These are installed as dependencies of goestools automatically (todo) but can be useful to install manually if you first want to double check that the SDR of your choice works as expected.
+
+### RTL-SDR
+
+Install `rtl-sdr`:
+
+```
+sudo apt-get install -y rtl-sdr
+```
+
+Run `rtl_test` to check that the USB dongle can be detected and that it can stream samples.
+
+### Airspy
+
+This should work for any Airspy (R1, R2, or Mini).
+
+Install `airspy`:
+
+```
+sudo apt-get install -y airspy
+```
+
+Run `airspy_info` to check that the USB dongle can be detected.
